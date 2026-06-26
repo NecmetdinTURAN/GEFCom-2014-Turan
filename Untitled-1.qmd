@@ -1,0 +1,15 @@
+---
+title: "GEFCom-2014-Turan"
+author: "Necmetdin Emre Turan"
+date: 26/06/2026
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: show
+    theme: cosmo
+jupyter: python3
+---
+
